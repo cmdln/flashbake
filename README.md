@@ -1,5 +1,7 @@
 # Welcome to Flashbake
 
+Moved to my personal forge so I can remove my Github account: https://git.cmdln.net/cmdln/flashbake
+
 Flashbake is about helping writers use Git version control to archive the evolution of their work. 
 This can include the initial creation of the work, edits to the work, as well as metadata surrounding the writing process. 
 
